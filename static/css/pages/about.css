@@ -1,0 +1,16 @@
+/* About Page Specific Styles */
+[data-module="about"] {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-left: 5px solid #e67e22;
+    border-radius: 4px;
+}
+
+[data-module="about"] h1 {
+    color: #e67e22;
+}
+
+[data-module="about"] p {
+    line-height: 1.6;
+    color: #666;
+}
